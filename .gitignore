@@ -1,0 +1,33 @@
+# Scan output and logs
+reports/*/
+!reports/templates/
+logs/
+*.log
+
+# Metasploit resource scripts (may contain sensitive info)
+configs/*.rc
+!configs/msf_resource.rc
+
+# Environment and credentials
+.env
+*.key
+*.secret
+*_credentials*
+
+# OpenVAS/GVM data
+*.xml.bak
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# IDE
+.vscode/
+.idea/
